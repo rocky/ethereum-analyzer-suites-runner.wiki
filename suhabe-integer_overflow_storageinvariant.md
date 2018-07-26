@@ -1,0 +1,3 @@
+This benchmark has a [subtraction in it that can't underflow](https://github.com/EthereumAnalysisBenchmarks/evm-analyzer-benchmark-suite/blob/master/benchmarks/suhabe/integer_overflow_storageinvariant.sol#L12) because the code maints a store infarient that the sum of the values of [map credit](https://github.com/EthereumAnalysisBenchmarks/evm-analyzer-benchmark-suite/blob/master/benchmarks/suhabe/integer_overflow_storageinvariant.sol#L5) must equal [variable balance](https://github.com/EthereumAnalysisBenchmarks/evm-analyzer-benchmark-suite/blob/master/benchmarks/suhabe/integer_overflow_storageinvariant.sol#L6). 
+
+Mythril handles this with multi-transactional analysis.
