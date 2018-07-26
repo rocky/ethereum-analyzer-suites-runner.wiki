@@ -1,0 +1,9 @@
+Ideas for improvements
+
+* tie the vulnerabilities found to the CWE-analog mentioned above. Common terminology, fix, and testing measurement would help in comparing what we’re all working on and speaking about
+* add code for running benchmark for each tool. (ConcenSys will definitely handle Mythril)
+* discuss and rate: 
+   * likelihood of seeing the benchmark problem in the wild
+   * severity of seeing the vulnerability tested
+   * difficulty (per tool)
+* Move project to http://github.com/ethereum space
