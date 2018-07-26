@@ -7,5 +7,12 @@ Furthermore, even though the overflow is harmless, it is probably
 _unintended_, so giving a message about the fact might not be so bad,
 especially if the severity is suitably adjusted.
 
+## severity
 
-rocky: My take with respect to _warning_ about this harmless overflow is also benign. And I suspect the difficulty for detecting it might be hard, although it might be attacked by some sort of compiler optimization technique of "dead code elimiation".
+(rocky) I don't think it severe.
+
+## ease of detection
+
+(rocky) Not easy. 
+
+It might be attacked by some sort of compiler optimization technique of "dead code elimination".
