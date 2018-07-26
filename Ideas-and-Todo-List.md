@@ -9,4 +9,4 @@ Ideas for improvements
 * Move project to http://github.com/ethereum space (help possibly from M HS)
 * See [Building an Ethereum Security Benchmark](https://discourse.secureth.org/t/building-an-ethereum-security-benchmark/63)
 * Make it easy to read (GitHub pages?)
-* Add explanations [here](see https://github.com/EthereumAnalysisBenchmarks/evm-analyzer-benchmark-suite/blob/master/benchmarks/suhabe/integer_overflow_add.rst)
+* Add explanations (see [here](https://github.com/EthereumAnalysisBenchmarks/evm-analyzer-benchmark-suite/blob/master/benchmarks/suhabe/integer_overflow_add.rst))
