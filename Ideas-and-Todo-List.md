@@ -7,3 +7,4 @@ Ideas for improvements
    * severity of seeing the vulnerability tested
    * difficulty (per tool)
 * Move project to http://github.com/ethereum space (help possibly from M HS)
+* See [Building an Ethereum Security Benchmark](https://discourse.secureth.org/t/building-an-ethereum-security-benchmark/63)
