@@ -1,6 +1,6 @@
 Ideas for improvements
 
-_Note: this page will go away once the below are incorporated as [issues](https://github.com/EthereumAnalysisBenchmarks/evm-analyzer-benchmark-suite/issues). 
+_Note: this page will go away once the below are incorporated as [issues](https://github.com/EthereumAnalysisBenchmarks/evm-analyzer-benchmark-suite/issues)._
 
 * add code for running benchmark for each tool. ConcenSys will definitely handle Mythril. 
 * discuss and rate: 
