@@ -13,4 +13,4 @@ The below starts out with teminology used in Suhabe's [EVM Code Analysis Tool Ev
 |Unsupported 	        | The tool does not support this particular bug type. |
 |Analysis Failed 	| The tool prints an exception. |
 |Timed out       	| The tool did not terminate within the specified time limit. |
-| Benign                | A false positive that doesn't have harmful effect, even if it is possibly unexpected behavior See [Issue #32](https://github.com/EthereumAnalysisBenchmarks/evm-analyzer-benchmark-suite/issues/6) for discussion |
+| Benign                | A false positive that doesn't have harmful effect, even if it is possibly unexpected behavior See [Issue #32](https://github.com/EthereumAnalysisBenchmarks/evm-analyzer-benchmark-suite/issues/6) for discussion. |
