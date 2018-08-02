@@ -7,7 +7,7 @@ From  https://empirehacking.slack.com/archives/C3PTWK7UM/p1527687839000321?threa
 > feliam: 
 So reaching an INVALID instruction is considered a bug in the benchmark?
 
-Suhabe Bugrara:  Yes
+> Suhabe Bugrara:  Yes
 
 > feliam: I fail to see the _unsafeness_ of that but I assume it is a solidity convention. I mean I can think of examples in which nothing bad happens (like that exact example (assert_minimal))
 
