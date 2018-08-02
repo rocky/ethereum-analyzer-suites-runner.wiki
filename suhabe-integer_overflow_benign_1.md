@@ -5,7 +5,7 @@ From https://empirehacking.slack.com/archives/C3PTWK7UM/p1527782327000235
 > It smells. But it wont lead to an unsafe state. (Whatever that is)
 > As for the solidity semantics of that code and not accounting for gas expense of it. Can not the compiler remove the body of that func?
 
-> montyly it's unclear for me if following the definition this code will be a bug or not:
+> montyly: it's unclear for me if following the definition this code will be a bug or not:
 
 ```solidity
 contract Benchmark {
