@@ -8,3 +8,4 @@ Let me draw your attention to a couple of pages we have here:
 
 * [[Terminology]]
 * [[Ideas and Todo List]]
+* [[Writing a new Benchmark Suite]]
