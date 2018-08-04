@@ -4,11 +4,11 @@ This is largely a placeholder for discussion on what constitutes a good benchmar
 
 However there are some things that the benchmark-suite-analyzer crew would like to have about each benchmark program in each suite. 
 
-# Meta data describing a bemchmark test
+# Meta data describing a benchmark test
 
 ## Description
 
-What does this benchark test? How does it test that? 
+What does this benchmark test? How does it test that? 
 
 ## Category
 
