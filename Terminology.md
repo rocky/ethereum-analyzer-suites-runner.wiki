@@ -5,7 +5,7 @@ The below starts out with teminology used in Suhabe's [EVM Code Analysis Tool Ev
 
 | Term 	        | Description                                                                                            |
 | ------------- | ------------------------------------------------------------------------------------------------------ |
-| True Positive |	Benchmark actually has the bug, and the tool reports that the benchmark has the bug.             |
+| [True Positive](TruePositive) |	Benchmark actually has the bug, and the tool reports that the benchmark has the bug.             |
 |True Negative 	| Benchmark does not actually have the bug, and the tool does not report that the benchmark has the bug. |
 |False Positive 	| Benchmark does not actually have the bug, but the tool reports that the benchmark has the bug. |
 |False Negative 	| Benchmark actually has the bug, but the tool does not report that the benchmark has the bug. |
