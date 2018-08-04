@@ -1,6 +1,6 @@
 Welcome to the evm-analyzer-benchmark-suite wiki!
 
-The intent here is to have a low-overhead way of jotting things down. However, for things that might warrant discussion, the issue tracker may be more suitable. 
+The intent here is to have a low-overhead way of jotting things down. However, for things that might warrant discussion, the [issue tracker](https://github.com/EthereumAnalysisBenchmarks/evm-analyzer-bench-suites/issues) may be more suitable. 
 
 Things can and will migrate from the wiki to the main repository or to issues.
 
