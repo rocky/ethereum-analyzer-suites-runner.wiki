@@ -1,3 +1,1 @@
-The tool did not terminate within the specified time limit.
-
-_TODO_: give an example
+The Analysis tool (e.g. Mythril or Manticore) tool not terminate within a timeout limit given in the `run.py` command via its default timeout value or given explicitly using the `-t` or `--timeout` option.
