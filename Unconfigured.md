@@ -1,0 +1,1 @@
+The YAML configuration doesn't have this test suite in it, so we don't know what to expect. For example, does the analyzer report a false positive, false negative, true positive or true negative?
