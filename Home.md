@@ -6,7 +6,7 @@ Things can and will migrate from the wiki to the main repository or to issues.
 
 Let me draw your attention to some of pages we have here:
 
-* [[[Vulnerability/Weakness Classes]]
+* [[Vulnerability/Weakness Classes]]
 * [[Terminology]]
 * [[Ideas and Todo List]]
 * [[Writing a new Benchmark Suite]]
