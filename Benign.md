@@ -30,4 +30,4 @@ So should an error be reported?
 
 One school of thought is no. However, in this case it doesn't hurt to point it out that possibility, because that code is suspicious and it would be clearer to a human if the above code is rewritten to omit the useless assignment statement. 
 
-In other words, reworking benign errors so there are uncontrovertably no errors can improve the code by making ti simpler and clearer.
+In other words, reworking benign errors so there are uncontrovertably no errors can improve the code by making it simpler and clearer.
