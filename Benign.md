@@ -1,4 +1,4 @@
-A false positive that doesn't have harmful effect, even if it is possibly unexpected behavior See https://github.com/EthereumAnalysisBenchmarks/ethereum-analyzer-suites-runner/issues/6 for a discussion.
+A false positive that doesn't have a harmful effect, even if it is possibly unexpected behavior See https://github.com/EthereumAnalysisBenchmarks/ethereum-analyzer-suites-runner/issues/6 for a discussion.
 
 Consider this example from the [Suhabe benchmark suite](https://github.com/ConsenSys/evm-analyzer-benchmark-suite/blob/master/benchmarks/integer_overflow_benign_1.sol):
 
