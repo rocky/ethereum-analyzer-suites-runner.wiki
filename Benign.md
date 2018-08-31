@@ -4,8 +4,8 @@ Consider this example from the [Suhabe benchmark suite](https://github.com/Conse
 
 ```solidity
 
-//Single transaction overflow
-//Post-transaction effect: overflow never escapes function
+//Single transaction undeflow
+//Post-transaction effect: underflow never escapes function
 
 pragma solidity ^0.4.19;
 
